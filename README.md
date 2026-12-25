@@ -11,5 +11,6 @@ LLMs: learn what its capable of and its limit
 
 Honest Citation : Learned different type of plagiarism to avoid it.
 
-🛠️ Tools Used
-
+# Tools I use 
+Perplexity: use to research.
+Zotero: Used for citations across multiple sources.
