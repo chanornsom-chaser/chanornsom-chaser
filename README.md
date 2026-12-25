@@ -14,3 +14,5 @@ Honest Citation : Learned different type of plagiarism to avoid it.
 # Tools I use 
 Perplexity: use to research.
 Zotero: Used for citations across multiple sources.
+#contact
+perfessional (dont have one)
